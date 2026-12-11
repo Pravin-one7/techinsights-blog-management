@@ -1,0 +1,64 @@
+
+:root {
+    font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    background: #ffffff;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+#root {
+    width: 100%;
+    max-width: 1126px;
+    min-width: 0;
+    min-height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+input,
+textarea,
+button {
+    max-width: 100%;
+    font-family: inherit;
+}
+
+@media (max-width: 600px) {
+    html,
+    body,
+    #root {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #root {
+        margin: 0;
+        border: none;
+    }
+}
